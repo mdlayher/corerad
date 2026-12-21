@@ -1,5 +1,13 @@
 # CHANGELOG
 
+## v1.4.1
+December 20, 2026
+
+This is a minor maintenance release following v1.4.0.
+
+- Updates dependencies, including [`ndp` v1.2.0](https://github.com/mdlayher/ndp/releases/tag/v1.2.0).
+- CoreRAD now requires Go 1.26+ to build.
+
 ## v1.4.0
 October 20, 2026
 
