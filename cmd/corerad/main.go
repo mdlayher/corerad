@@ -86,7 +86,7 @@ func main() {
 
 	msg := fmt.Sprintf("%s starting with configuration file %q", build.Banner(), *cfgFlag)
 	ll.Print(msg)
-	_ = n.Notify(sdnotify.Statusf(msg))
+	_ = n.Notify(sdnotify.Statusf("%s", msg))
 
 	f, err := os.Open(*cfgFlag)
 	if err != nil {

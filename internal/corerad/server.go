@@ -360,7 +360,7 @@ func (t *signalTask) Run(ctx context.Context) error {
 	t.t.set(sig)
 	msg := fmt.Sprintf("received %s, shutting down", sig)
 	t.ll.Print(msg)
-	_ = t.n.Notify(sdnotify.Statusf(msg), sdnotify.Stopping)
+	_ = t.n.Notify(sdnotify.Statusf("%s", msg), sdnotify.Stopping)
 	t.cancel()
 
 	// Stop handling signals at this point to allow the user to forcefully
